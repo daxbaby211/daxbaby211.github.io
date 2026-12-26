@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Happy Birthday</title>
+<style>
+  /* COLORS: change these codes if she likes other colors */
+  :root { --bg:#bfe6ff; --paper:#fff; --ink:#173a5e; --pop:#fff; --gold:#173a5e; } body { color:#173a5e !important; }
+  body { margin:0; background:var(--bg); color:var(--paper); font:18px/1.6 Georgia, serif; text-align:center; }
+  section { max-width:600px; margin:0 auto; padding:48px 20px; }
+  h1 { font-size:2.8rem; line-height:1.15; color:var(--gold); }
+  button { background:var(--pop); color:var(--ink); border:0; border-radius:40px; padding:16px 32px; font:bold 1.1rem Georgia, serif; cursor:pointer; }
+  figure { background:var(--paper); color:var(--ink); padding:12px; margin:0 0 36px; transform:rotate(-2deg); }
+  figure:nth-of-type(even) { transform:rotate(2deg); }
+  img { width:100%; display:block; }
+  details { border:2px solid var(--pop); border-radius:14px; padding:14px; margin:12px 0; }
+  summary { cursor:pointer; }
+  #gift { display:none; }
+  .heart { position:fixed; top:-30px; color:var(--pop); animation:fall 4s linear forwards; pointer-events:none; }
+  @keyframes fall { to { transform:translateY(110vh) rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<section style="min-height:80vh; display:flex; flex-direction:column; justify-content:center; align-items:center">
+  <!-- CHANGE: her name -->
+  <h1>Happy Birthday, Advuu Baby✨💗</h1>
+  <p>I made this for you.</p>
+  <button onclick="openGift()">Open your present</button>
+</section>
+
+<div id="gift">
+  <section>
+    <!-- CHANGE: your letter -->
+    <h2>A letter for you</h2>
+    <p>Happy 17th birthday my Advuuu✨. I can't believe ur turning 17 already I hope today brings you the biggest smile lots of happiness and everything you have ever wished for I just want you to know how much I love you and how special u are to me I'm genuinely so grateful to have u in my life you mean more to me than I can ever properly explain and I hope you never forget that   I want to see you happy smiling  and achieving everything you've ever dreamed of I want to be there for you on your good days your bad days and all the little moments in between whenever you need someone I hope you know you can count on me ill always be there to listen to you support u encourage u and remind you howw amazingggg takli u are,,,,, I know I am not perfect and I know I have my own flaws but I promise ill always try my best ill keep learning keep improving and keep trying to make you feel loved appreciated and happy I never want you to feel like you aren't imp bcs u truly are  I wish I could give u all the happiness in the world I hope this year bings you beautiful memories new experiences success and countless reasons to smile please never stop being the person u are keep laughing at the silliest things and keep being you  thank u for all the memories the laughs the convos and all the little moments that mean so much to me I love a lot Advita more than these words could ever explain Enjoy your 17ths to the fullest my love smile a little more and have the most beautiful day happy birthday once again my fav girl I love you so so much babes</p>
+  </section>
+
+  <section>
+    <!-- CHANGE: captions. Put photo1.jpg, photo2.jpg, photo3.jpg next to this file -->
+    <h2>Us</h2>
+    <figure><img src="photo1.jpg" alt="Us, photo 1"><figcaption>the time i went into sm drawing vali game and tried my very best to write you're name I hope you know I suck at drawing but I still tried 😭 just to see you smiling :)</figcaption></figure>
+    <figure><img src="photo2.jpg" alt="Us, photo 2"><figcaption>the time we played expedition Antarctica the bestttt peak time we enjoyed a lot and u kept dying falling I had to wait Har bar 😭 for you to come up but its okay now I miss that time I hope we make more memories like these keep on making for the rest of our life 💗</figcaption></figure>
+    <figure><img src="photo3.jpg" alt="Us, photo 3"><figcaption>oh haaa tower of hell 🤣 the game where u die the most and I win all the bets I wish you become pro like me 😎 one day for sure I hope we never leave tower of hell cause its the game where we spent the most of our time laughing talking fighting over silly things. </figcaption></figure>
+  <
+<h2>My pidu baby 🩵</h2><figure><img src="new1.jpg" alt="Us"></figure><figure><img src="new2.jpg" alt="Us"></figure><figure><img src="new3.jpg" alt="Us"></figure>
+
+  <section>
+    <!-- CHANGE: reasons -->
+    <h2>Tap to see why I love you so much</h2>
+    <details><summary>Reason 1</summary><p>when u laugh I can't stop smiling its just so funny and cute at the same time </p></details>
+    <details><summary>Reason 2</summary><p>you remember the smallest things I tell you and you actually remember it all that's just so sweet and that means so much to me  </p></details>
+    <details><summary>Reason 3</summary><p> with you I don't have to pretend to be anyone else with you I feel like home but honestly I don't need any reasons to love you </p></details>
+  </section>
+
+  <section>
+    <!-- CHANGE: last line -->
+    <h1> ilove youuuu. Happy birthdayyy babyyyy!🤍</h1>
+    <p>yours, dakshu</p>
+  </section>
+</div>
+
+<script>
+function openGift() {
+  document.getElementById('gift').style.display = 'block';
+  for (let i = 0; i < 40; i++) {
+    const h = document.createElement('div');
+    h.className = 'heart';
+    h.textContent = '♥';
+    h.style.left = Math.random() * 95 + 'vw';
+    h.style.fontSize = 14 + Math.random() * 20 + 'px';
+    h.style.animationDelay = Math.random() * 2 + 's';
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 6500);
+  }
+  setTimeout(() => document.getElementById('gift').scrollIntoView({behavior: 'smooth'}), 800);
+}
+</script>
+<script>
+document.querySelector('button').addEventListener('click', function () {
+  var song = document.createElement('iframe');
+  song.src = 'https://www.youtube.com/embed/4tPJPE4uOEo?autoplay=1&playsinline=1';
+  song.allow = 'autoplay; encrypted-media';
+  song.referrerPolicy = 'strict-origin-when-cross-origin';
+  song.style.cssText = 'width:280px;height:160px;border:0;margin-top:20px';
+  this.after(song);
+}, { once: true });
+</script></body>
+</html>
